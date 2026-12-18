@@ -326,6 +326,7 @@ openclaw --version  # 确认版本为 2026.9.3
 - **GitHub仓库**：https://github.com/openclaw/openclaw
 - **ClawHub技能广场**：https://clawhub.ai
 - **Awesome Skills合集**：https://github.com/VoltAgent/awesome-openclaw-skills
+- **Gold VM Manager（隔离虚拟机底座）**：https://goldvmmanager.com —— 免费开源，把 Claude Code / OpenClaw 关进独立虚拟机跑，专属代理出口防封号，拖拽传文件
 
 ## 💡 实战案例精选
 
