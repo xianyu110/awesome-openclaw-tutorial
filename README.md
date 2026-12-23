@@ -27,6 +27,9 @@
 | | [**gpt-codex**](https://github.com/xianyu110/gpt-codex) · [教程站](https://codex.maynorai.top/) | 写给小白的 OpenAI Codex 中文教程：从 0 到 1 把 Codex 真正用起来 | [![Stars](https://img.shields.io/github/stars/xianyu110/gpt-codex?style=flat-square&logo=github&label=Stars)](https://github.com/xianyu110/gpt-codex) |
 | | [**awesome-codex-tutorial**](https://github.com/xianyu110/awesome-codex-tutorial) · [在线版](https://xianyu110.github.io/awesome-codex-tutorial/) | Codex 中文教程库：入门教程、系列图文教程、实战案例库与速查资料 | [![Stars](https://img.shields.io/github/stars/xianyu110/awesome-codex-tutorial?style=flat-square&logo=github&label=Stars)](https://github.com/xianyu110/awesome-codex-tutorial) |
 | | [**awesome-claudcode-tutorial**](https://github.com/xianyu110/awesome-claudcode-tutorial) · [在线阅读](https://awesome.claude-opus.top/zh/) | 最全面的 Claude Code 中文教程，从零基础到企业级应用 | [![Stars](https://img.shields.io/github/stars/xianyu110/awesome-claudcode-tutorial?style=flat-square&logo=github&label=Stars)](https://github.com/xianyu110/awesome-claudcode-tutorial) |
+| | [**tryallapi-hub**](https://github.com/xianyu110/tryallapi-hub) · [在线站](https://xianyu110.github.io/tryallapi-hub/) | TryAllAPI 全模型实测汇总：278 个在架模型（GPT-6.3 Astra / Claude Opus 5.6 / Grok 4.7 等）逐篇介绍 + 真实操作截图 | [![Stars](https://img.shields.io/github/stars/xianyu110/tryallapi-hub?style=flat-square&logo=github&label=Stars)](https://github.com/xianyu110/tryallapi-hub) |
+
+> 🔑 **需要 API 调用 GPT-6.3 Astra / Claude Opus 5.6 / Grok 4.7 等模型？** 用 [TryAllAPI](https://tryallapi.com) 一个 Key 搞定（OpenAI 兼容，Base URL `https://tryallapi.com/v1`），全部 278 个模型的实测介绍见 [tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)。
 
 > 🦞 以下为 OpenClaw 中文教程原有内容，持续保留并按版本校对。
 
