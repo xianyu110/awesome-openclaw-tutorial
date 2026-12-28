@@ -271,7 +271,7 @@ def main():
 
 【API 配置】
   默认 API: https://api.nextaicore.com
-  默认 Key: sk-WY9Rx5caemo39xIMN2OCNQ4cD3L0RDtKmC9Q1rot9rcKxgow
+  默认 Key: YOUR_API_KEY
   默认模型: gemini-3-pro-image-preview
   
   可通过环境变量覆盖:
