@@ -260,7 +260,7 @@ python scripts/generate_image.py \
 ### 默认配置
 
 ```python
-API_KEY = "sk-HoyC9xe8aB0CRC6j4EvuM0zRcN9TTYnIMjACMCeGvd95tuhQ"
+API_KEY = "YOUR_API_KEY"
 BASE_URL = "https://tryallapi.com"
 MODEL = "gemini-3-pro-image-preview"
 ```

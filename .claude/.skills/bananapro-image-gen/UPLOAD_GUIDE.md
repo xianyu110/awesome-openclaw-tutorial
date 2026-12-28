@@ -151,7 +151,7 @@ text-to-image, visualization, diagram, concept-art
 
 ```python
 # ❌ 不要硬编码 API Key
-API_KEY = "sk-HoyC9xe8aB0CRC6j4EvuM0zRcN9TTYnIMjACMCeGvd95tuhQ"
+API_KEY = "YOUR_API_KEY"
 
 # ✅ 使用环境变量
 API_KEY = os.getenv("NEXTAI_API_KEY", "")

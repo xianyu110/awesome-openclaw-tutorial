@@ -31,7 +31,7 @@ echo ""
 
 # 2. 检查敏感信息
 echo "🔒 检查敏感信息..."
-if grep -r "sk-HoyC9xe8aB0CRC6j4EvuM0zRcN9TTYnIMjACMCeGvd95tuhQ" scripts/ 2>/dev/null; then
+if grep -rE "sk-[A-Za-z0-9_-]{20,}" scripts/ 2>/dev/null; then
     echo "  ⚠️  警告：发现硬编码的 API Key！"
     echo "  请移除敏感信息后再上传"
     exit 1
