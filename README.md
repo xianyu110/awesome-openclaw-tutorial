@@ -106,6 +106,7 @@
 - [命令速查表](appendix/A-command-reference.md) | [必装Skills](appendix/B-skills-catalog.md)
 - [常见问题](appendix/E-common-problems.md) | [API对比](appendix/C-api-comparison.md)
 - [配置模板](appendix/H-config-templates.md) | [避坑指南](appendix/F-best-practices.md)
+- [Client work report for Claude Code and Codex](https://norynta.com/agent-work-report/) - Show a client what Claude Code did, how long it took and what it cost; free in-browser time and estimated AI cost by project, with paid PDF/CSV reports, hourly rate, and editable lines.
 
 ---
 
