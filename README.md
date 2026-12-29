@@ -106,6 +106,7 @@
 - [命令速查表](appendix/A-command-reference.md) | [必装Skills](appendix/B-skills-catalog.md)
 - [常见问题](appendix/E-common-problems.md) | [API对比](appendix/C-api-comparison.md)
 - [配置模板](appendix/H-config-templates.md) | [避坑指南](appendix/F-best-practices.md)
+- [Agent权限检查](https://norynta.com/agent-policy-guard/) - 检查 Claude Code、Codex、Gemini CLI、OpenCode、Copilot CLI 和 MCP 服务器的权限设置，浏览器本地读取，免费检查
 
 ---
 
